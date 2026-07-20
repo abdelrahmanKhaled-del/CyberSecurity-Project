@@ -6,11 +6,6 @@ import random
 import os
 import time
 
-
-# =====================================================
-# TRUE MODERN THEME
-# =====================================================
-
 BG = "#0b0f19"
 SIDEBAR = "#121826"
 BOX = "#1b2333"
@@ -18,11 +13,6 @@ FG = "#f1f5f9"
 ACCENT = "#38bdf8"
 BUTTON = "#1e293b"
 HOVER = "#334155"
-
-
-# =====================================================
-# CORE CIPHERS
-# =====================================================
 
 def caesar_encrypt(text, key):
 
@@ -126,11 +116,6 @@ def vigenere_decrypt(text, key):
 
     return result
 
-
-# =====================================================
-# EXTRA FEATURES
-# =====================================================
-
 def brute_force(text):
 
     results = []
@@ -202,9 +187,6 @@ def encryption_strength(layers, message_length):
         return "Strong"
 
 
-# =====================================================
-# SMART AI CRACK MODE
-# =====================================================
 
 def smart_ai_crack(text):
 
@@ -246,10 +228,6 @@ def smart_ai_crack(text):
     )
 
 
-# =====================================================
-# BENCHMARK SYSTEM
-# =====================================================
-
 def benchmark_encryption(text):
 
     results = []
@@ -283,11 +261,6 @@ def benchmark_encryption(text):
         + "\n".join(results)
     )
 
-
-# =====================================================
-# CIPHER COMPARISON LAB
-# =====================================================
-
 def cipher_comparison_lab(text):
 
     caesar_result = caesar_encrypt(text, 5)
@@ -303,11 +276,6 @@ def cipher_comparison_lab(text):
         f"Atbash Cipher:\n{atbash_result}\n\n"
         f"Vigenere Cipher:\n{vigenere_result}\n"
     )
-
-
-# =====================================================
-# HISTORY SYSTEM
-# =====================================================
 
 history = []
 
@@ -328,10 +296,6 @@ def view_history():
 
     return "\n".join(history)
 
-
-# =====================================================
-# EXPORT REPORT
-# =====================================================
 
 def export_report(original, result, cipher_type, key):
 
@@ -360,9 +324,6 @@ Key:
         file.write(report)
 
 
-# =====================================================
-# FILE ENCRYPTION
-# =====================================================
 
 def encrypt_file():
 
@@ -394,10 +355,6 @@ def encrypt_file():
     return f"Encrypted file saved as:\n{output_file}"
 
 
-# =====================================================
-# CIPHER CHAIN
-# =====================================================
-
 def cipher_chain(text, key, keyword):
 
     result = caesar_encrypt(text, key)
@@ -410,10 +367,6 @@ def cipher_chain(text, key, keyword):
 
     return result
 
-
-# =====================================================
-# AI MODE
-# =====================================================
 
 def ai_mode(text):
 
@@ -442,10 +395,6 @@ def ai_mode(text):
         f"Encrypted Message:\n{result}"
     )
 
-
-# =====================================================
-# POPUP INPUT
-# =====================================================
 
 def simple_input(prompt):
 
@@ -496,17 +445,9 @@ def simple_input(prompt):
     return result["value"]
 
 
-# =====================================================
-# MULTI-LAYER ENCRYPTION TRACKER
-# =====================================================
-
 current_encrypted_message = ""
 total_decryption_key = 0
 
-
-# =====================================================
-# MAIN APP LOGIC
-# =====================================================
 
 def run():
 
@@ -635,9 +576,6 @@ def run():
     output_box.insert(tk.END, result)
 
 
-# =====================================================
-# MAIN WINDOW
-# =====================================================
 
 root = tk.Tk()
 
@@ -649,10 +587,6 @@ root.configure(bg=BG)
 
 root.resizable(False, False)
 
-
-# =====================================================
-# SCROLLABLE SIDEBAR
-# =====================================================
 
 sidebar_container = tk.Frame(root, bg=SIDEBAR, width=240)
 
@@ -697,10 +631,6 @@ canvas.pack(side="left", fill="both", expand=True)
 scrollbar.pack(side="right", fill="y")
 
 
-# =====================================================
-# MAIN AREA
-# =====================================================
-
 main_area = tk.Frame(root, bg=BG)
 
 main_area.pack(side="right", fill="both", expand=True)
@@ -714,10 +644,6 @@ def set_action(action):
     selected_action.set(action)
 
 
-# =====================================================
-# SIDEBAR TITLE
-# =====================================================
-
 sidebar_title = tk.Label(
     scrollable_frame,
     text="TOOLS",
@@ -728,10 +654,6 @@ sidebar_title = tk.Label(
 
 sidebar_title.pack(pady=20)
 
-
-# =====================================================
-# BUTTON LIST
-# =====================================================
 
 buttons = [
     "Encrypt",
@@ -752,11 +674,6 @@ buttons = [
     "View History"
 ]
 
-
-# =====================================================
-# CREATE BUTTONS
-# =====================================================
-
 for action in buttons:
 
     btn = tk.Button(
@@ -776,11 +693,6 @@ for action in buttons:
 
     btn.pack(pady=4, padx=10)
 
-
-# =====================================================
-# TITLE
-# =====================================================
-
 header = tk.Label(
     main_area,
     text="🔐 Cipher Toolkit Pro",
@@ -790,11 +702,6 @@ header = tk.Label(
 )
 
 header.pack(pady=20)
-
-
-# =====================================================
-# INPUT BOX
-# =====================================================
 
 input_box = tk.Text(
     main_area,
@@ -809,10 +716,6 @@ input_box = tk.Text(
 
 input_box.pack(pady=10)
 
-
-# =====================================================
-# RUN BUTTON
-# =====================================================
 
 run_button = tk.Button(
     main_area,
@@ -832,10 +735,6 @@ run_button = tk.Button(
 run_button.pack(pady=15)
 
 
-# =====================================================
-# OUTPUT BOX
-# =====================================================
-
 output_box = tk.Text(
     main_area,
     height=22,
@@ -850,8 +749,5 @@ output_box = tk.Text(
 output_box.pack(pady=10)
 
 
-# =====================================================
-# START APP
-# =====================================================
 
 root.mainloop()
